@@ -1,17 +1,8 @@
 @import "tailwindcss";
 @import "tw-animate-css";
+@import "tailwindcss";
 
 @custom-variant dark (&:is(.dark *));
-
-@layer base {
-  * {
-    @apply border-border outline-ring/50 antialiased;
-    font-family: var(--font-sans);
-  }
-  body {
-    @apply bg-background text-foreground;
-  }
-}
 
 @layer base {
   * {
@@ -21,8 +12,6 @@
     @apply bg-background text-foreground;
   }
 }
-
-@import "tailwindcss";
 
 @custom-variant dark (&:is(.dark *));
 
@@ -194,4 +183,9 @@
   body {
     @apply bg-background text-foreground;
   }
+}
+
+.title{
+  font-size: 1.5rem;
+  font-weight: 600;
 }
